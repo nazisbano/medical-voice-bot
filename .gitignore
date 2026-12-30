@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+venv*/
+.venv/
+.venv*/
+
+# User data and generated media
+.gradio/
+*.mp3
+*.wav
+*.m4a
+*.webm
+*.mp4
+
+# Python cache
+__pycache__/
+*.py[cod]
